@@ -1,0 +1,32 @@
+# ============================================
+# NGL Spammer Ultra - Requirements
+# ============================================
+# Created by: Xbibz Official
+# Version: 1.0.0
+# Python: 3.7+
+# ============================================
+
+
+requests>=2.31.0
+urllib3>=2.0.0
+simplejson>=3.19.0
+colorama>=0.4.6
+
+# ============================================
+# Development Dependencies
+# ============================================
+
+
+# pylint>=3.0.0
+# black>=23.0.0
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+
+# ============================================
+# Notes:
+# - requests: Main library for HTTP requests
+# - urllib3: Underlying library for requests
+# - simplejson: Faster JSON parsing (optional)
+# - colorama: Cross-platform colored terminal
+# ============================================
+# Xbibzzz Lopeeee Anyaaaaaaa
